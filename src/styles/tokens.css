@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: #faf6f3;
+  --color-surface: #ffffff;
+  --color-surface-2: #f6eee9;
+
+  --color-ink: #1c1917;
+  --color-muted: #78716c;
+  --color-faint: #a8a29e;
+
+  --color-line: #e9dfd9;
+  --color-line-strong: #dccfc7;
+
+  --color-primary: #b01e28;
+  --color-primary-strong: #8f151e;
+  --color-primary-soft: #fcebec;
+  --color-primary-border: #f3cdd0;
+
+  --color-success: #17795e;
+  --color-success-soft: #e8f5f0;
+  --color-warning: #b45309;
+  --color-warning-soft: #fef3e2;
+  --color-danger: #b42318;
+  --color-danger-strong: #991b1b;
+  --color-danger-soft: #fdecea;
+  --color-teal: #0f766e;
+  --color-teal-soft: #e6f4f1;
+  --color-indigo: #4338ca;
+  --color-indigo-soft: #eef0ff;
+
+  --color-blood-soft: #f5efeb;
+  --color-blood-border: #ead9d2;
+
+  --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+
+  --radius-input: 0.75rem;
+  --radius-card: 1.25rem;
+  --radius-sheet: 1.5rem;
+
+  --shadow-overlay: 0 24px 48px -12px rgb(28 25 23 / 0.18);
+  --shadow-pop: 0 8px 24px -8px rgb(28 25 23 / 0.14);
+}
